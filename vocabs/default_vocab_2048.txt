@@ -1,0 +1,2048 @@
+dog
+cat
+horse
+elephant
+tiger
+lion
+bear
+wolf
+eagle
+owl
+dolphin
+whale
+butterfly
+spider
+snake
+frog
+turtle
+rabbit
+deer
+fox
+penguin
+parrot
+flamingo
+jellyfish
+octopus
+shark
+coral
+bee
+ant
+dragonfly
+forest
+ocean
+mountain
+desert
+river
+lake
+waterfall
+canyon
+volcano
+glacier
+meadow
+swamp
+cave
+island
+cliff
+valley
+plateau
+tundra
+savanna
+jungle
+sunset
+sunrise
+dawn
+dusk
+twilight
+midnight
+noon
+golden hour
+blue hour
+starlight
+moonlight
+aurora
+rainbow
+lightning
+eclipse
+city
+village
+castle
+temple
+bridge
+tower
+lighthouse
+ruins
+skyscraper
+cathedral
+cottage
+palace
+factory
+train station
+harbor
+market
+library
+museum
+garden
+park
+portrait
+landscape
+still life
+abstract
+geometric
+surreal
+minimalist
+maximalist
+fractal
+mosaic
+mandala
+kaleidoscope
+silhouette
+panorama
+close-up
+macro
+aerial
+underwater
+symmetry
+asymmetry
+impressionist
+expressionist
+cubist
+art nouveau
+art deco
+baroque
+renaissance
+gothic
+pop art
+street art
+graffiti
+pixel art
+vaporwave
+cyberpunk
+steampunk
+solarpunk
+dieselpunk
+retrofuturism
+brutalism
+modernism
+postmodern
+psychedelic
+ukiyo-e
+watercolor
+oil painting
+acrylic
+pencil sketch
+charcoal drawing
+ink wash
+pastel
+gouache
+fresco
+tempera
+digital art
+3d render
+vector art
+collage
+mixed media
+sculpture
+origami
+stained glass
+woodcut
+linocut
+etching
+lithograph
+screen print
+neon
+fluorescent
+metallic
+holographic
+iridescent
+matte
+glossy
+translucent
+transparent
+opaque
+red
+blue
+green
+yellow
+orange
+purple
+pink
+cyan
+magenta
+teal
+indigo
+violet
+crimson
+scarlet
+burgundy
+maroon
+coral
+peach
+salmon
+amber
+gold
+silver
+bronze
+copper
+platinum
+ivory
+ebony
+obsidian
+jade
+ruby
+sapphire
+emerald
+turquoise
+lavender
+mauve
+chartreuse
+periwinkle
+ochre
+sienna
+umber
+sepia
+monochrome
+black and white
+duotone
+gradient
+pastel colors
+earth tones
+jewel tones
+neon colors
+warm palette
+cool palette
+complementary
+analogous
+triadic
+dark
+bright
+dim
+vivid
+muted
+saturated
+desaturated
+high contrast
+low contrast
+soft
+harsh
+diffused
+focused
+backlit
+sidelit
+rim lighting
+ambient
+dramatic lighting
+chiaroscuro
+rembrandt lighting
+studio lighting
+natural light
+candlelight
+firelight
+bioluminescence
+fog
+rain
+snow
+storm
+thunder
+hail
+mist
+dew
+frost
+ice
+fire
+smoke
+steam
+dust
+sand
+wind
+tornado
+hurricane
+blizzard
+drought
+flood
+stone
+wood
+metal
+glass
+fabric
+leather
+silk
+velvet
+linen
+cotton
+wool
+ceramic
+porcelain
+marble
+granite
+sandstone
+limestone
+slate
+brick
+concrete
+clay
+paper
+parchment
+wax
+crystal
+diamond
+pearl
+amber material
+bone
+shell
+feather
+moss
+bark
+bamboo
+rattan
+flowers
+roses
+tulips
+sunflowers
+cherry blossom
+orchid
+lotus
+lily
+daisy
+iris
+lavender flowers
+wildflowers
+bouquet
+wreath
+vine
+ivy
+fern
+succulent
+cactus
+bonsai
+autumn
+spring
+summer
+winter
+harvest
+bloom
+frost season
+monsoon
+dry season
+rainy season
+architecture
+interior
+exterior
+furniture
+textile
+clothing
+jewelry
+weapon
+armor
+vehicle
+spacecraft
+robot
+android
+cyborg
+mech
+drone
+satellite
+rocket
+submarine
+airship
+hot air balloon
+clockwork
+gears
+circuit
+motherboard
+hologram
+portal
+wormhole
+nebula
+galaxy
+constellation
+planet
+asteroid
+comet
+black hole
+supernova
+quasar
+solar system
+space station
+alien world
+crater
+rings of saturn
+mars surface
+lunar landscape
+deep space
+cosmic dust
+dark matter
+quantum
+atomic
+molecular
+cellular
+microscopic
+neural network
+DNA helix
+fibonacci spiral
+golden ratio
+tessellation
+fractal pattern
+wave pattern
+ripple
+vortex
+spiral
+helix
+lattice
+honeycomb
+crystal structure
+tree of life
+labyrinth
+maze
+infinity symbol
+yin yang
+ouroboros
+sacred geometry
+mandelbrot set
+voronoi
+celtic knot
+aztec pattern
+tribal pattern
+paisley
+damask
+herringbone
+chevron
+polka dot
+stripe
+plaid
+houndstooth
+argyle
+gingham
+toile
+chinoiserie
+ikat
+batik
+tie dye
+camouflage
+food
+fruit
+bread
+cake
+sushi
+pizza
+chocolate
+wine
+coffee
+tea
+feast
+market stall
+spices
+herbs
+kitchen
+cooking
+baking
+harvest table
+picnic
+banquet
+emotion
+joy
+sorrow
+anger
+fear
+wonder
+nostalgia
+melancholy
+serenity
+chaos
+harmony
+tension
+release
+mystery
+revelation
+solitude
+community
+isolation
+connection
+transformation
+decay
+growth
+birth
+death
+rebirth
+evolution
+revolution
+meditation
+dance
+music
+rhythm
+melody
+symphony
+jazz
+blues
+rock
+classical music
+electronic music
+ambient music
+folk music
+opera
+chorus
+solo
+duet
+orchestra
+drummer
+guitarist
+pianist
+violin
+cello
+flute
+trumpet
+saxophone
+harp
+drum
+ancient
+medieval
+victorian
+edwardian
+roaring twenties
+art deco era
+mid century modern
+seventies
+eighties
+nineties
+millennium
+future
+dystopian
+utopian
+post-apocalyptic
+prehistoric
+bronze age
+iron age
+industrial revolution
+space age
+information age
+mythology
+fairy tale
+legend
+folklore
+epic
+saga
+chronicle
+fable
+parable
+allegory
+hero
+villain
+trickster
+sage
+warrior
+mage
+healer
+explorer
+inventor
+alchemist
+dragon
+phoenix
+unicorn
+griffin
+mermaid
+centaur
+minotaur
+sphinx
+kraken
+leviathan
+golem
+fairy
+elf
+dwarf
+giant
+angel
+demon
+spirit
+ghost
+shadow
+crown
+throne
+scepter
+shield
+sword
+bow
+staff
+chalice
+key
+lock
+mirror
+compass
+hourglass
+scale
+lantern
+torch
+candle
+bell
+book
+scroll
+map
+flag
+banner
+mask
+puppet
+doll
+chess piece
+dice
+card
+coin
+gem
+ring
+amulet
+talisman
+totem
+idol
+altar
+ceremony
+ritual
+festival
+carnival
+parade
+masquerade
+ball
+theatre
+cinema
+circus
+arena
+colosseum
+amphitheatre
+stadium
+academy
+observatory
+laboratory
+workshop
+forge
+mill
+mine
+quarry
+vineyard
+orchard
+greenhouse
+aquarium
+terrarium
+aviary
+zoo
+sanctuary
+temple grounds
+monastery
+cloister
+courtyard
+arcade
+promenade
+boulevard
+alley
+staircase
+corridor
+attic
+cellar
+dungeon
+tower room
+balcony
+terrace
+rooftop
+dome
+arch
+column
+pillar
+buttress
+gargoyle
+weathervane
+sundial
+fountain
+well
+aqueduct
+dam
+canal
+dock
+pier
+jetty
+wharf
+boardwalk
+drawbridge
+suspension bridge
+covered bridge
+viaduct
+tunnel
+gateway
+portcullis
+rampart
+battlement
+turret
+keep
+moat
+crenellation
+arrow slit
+murder hole
+barbican
+bailey
+ward
+great hall
+throne room
+banquet hall
+chapel
+crypt
+ossuary
+catacomb
+mausoleum
+tomb
+sarcophagus
+obelisk
+monolith
+megalith
+dolmen
+menhir
+stone circle
+cairn
+barrow
+tumulus
+ziggurat
+pyramid
+step pyramid
+pagoda
+minaret
+stupa
+torii gate
+spirit house
+waystone
+milestone
+crossroad
+fork in the road
+dead end
+clearing
+glade
+grove
+thicket
+hedge
+topiary
+maze garden
+zen garden
+rock garden
+water garden
+roof garden
+walled garden
+secret garden
+enchanted forest
+dark woods
+petrified forest
+bamboo grove
+mangrove
+kelp forest
+coral reef
+tide pool
+sea cave
+grotto
+cenote
+sinkhole
+hot spring
+geyser
+fumarole
+lava flow
+obsidian field
+crystal cave
+ice cave
+glacier crevasse
+iceberg
+frozen lake
+permafrost
+tidal flat
+salt flat
+sand dune
+oasis
+mirage
+dust devil
+sandstorm
+wildfire
+controlled burn
+ember
+ash
+soot
+charcoal residue
+rust
+patina
+verdigris
+tarnish
+weathering
+erosion
+stalactite
+stalagmite
+fossil
+petrification
+mineralization
+crystallization
+oxidation
+reduction
+fusion
+fission
+entropy
+symmetry breaking
+phase transition
+resonance
+interference
+diffraction
+refraction
+reflection
+absorption
+emission
+fluorescence
+phosphorescence
+incandescence
+luminescence
+radiance
+brilliance
+sparkle
+shimmer
+glitter
+gleam
+glow
+flash
+flicker
+pulse
+throb
+surge
+cascade
+torrent
+deluge
+trickle
+drip
+splash
+spray
+foam
+bubble
+ripple effect
+wave crest
+undertow
+whirlpool
+maelstrom
+eddy
+current
+drift
+flow
+stream
+tributary
+confluence
+delta
+estuary
+fjord
+lagoon
+atoll
+archipelago
+peninsula
+isthmus
+cape
+promontory
+headland
+bluff
+escarpment
+ridge
+saddle
+pass
+col
+cirque
+moraine
+drumlin
+esker
+kettle lake
+oxbow lake
+playa
+mesa
+butte
+pinnacle
+spire
+monolith tower
+natural arch
+natural bridge
+sea stack
+sea arch
+blowhole
+tide pool detail
+intertidal zone
+subtidal zone
+abyssal plain
+oceanic trench
+mid ocean ridge
+hydrothermal vent
+black smoker
+brine pool
+deep ocean
+twilight zone ocean
+midnight zone ocean
+hadal zone
+benthic zone
+pelagic zone
+reef crest
+reef flat
+lagoon floor
+mangrove root
+seagrass bed
+whale fall
+ship wreck
+treasure chest
+anchor
+compass rose
+nautical chart
+astrolabe
+sextant
+telescope
+microscope lens
+prism
+kaleidoscope lens
+camera obscura
+pinhole
+aperture
+depth of field
+bokeh
+lens flare
+chromatic aberration
+motion blur
+long exposure
+double exposure
+multiple exposure
+cyanotype
+daguerreotype
+tintype
+polaroid
+infrared
+ultraviolet
+x-ray
+thermal imaging
+sonar
+radar
+lidar
+satellite imagery
+aerial photography
+drone photography
+time lapse
+slow motion
+freeze frame
+panoramic
+fisheye
+tilt shift
+miniature effect
+forced perspective
+anamorphic
+dutch angle
+bird eye view
+worm eye view
+over the shoulder
+point of view
+establishing shot
+close up shot
+extreme close up
+medium shot
+wide shot
+extreme wide shot
+two shot
+group shot
+action shot
+candid
+posed
+documentary
+reportage
+editorial
+fashion
+glamour
+beauty
+product
+food photography
+still life photography
+street photography
+landscape photography
+seascape
+cityscape
+nightscape
+astrophotography
+light painting
+steel wool
+sparkler
+fireworks
+bonfire
+campfire
+hearth
+forge fire
+kiln
+furnace
+smelter
+crucible
+anvil
+hammer
+tongs
+bellows
+chimney
+smokestack
+cooling tower
+wind turbine
+solar panel
+hydroelectric
+geothermal
+nuclear
+fusion reactor
+particle accelerator
+supercollider
+quantum computer
+server rack
+data center
+control room
+mission control
+cockpit
+bridge of ship
+helm
+navigation
+cartography
+topography
+bathymetry
+surveying
+triangulation
+geodesy
+projection
+mercator
+orthographic
+azimuthal
+conic
+globe
+world map
+treasure map
+star chart
+constellation map
+celestial sphere
+planisphere
+armillary sphere
+orrery
+sundial shadow
+water clock
+pendulum
+metronome
+tuning fork
+resonator
+oscilloscope
+waveform
+signal
+frequency
+amplitude
+wavelength
+spectrum
+prism rainbow
+diffraction grating
+interference pattern
+standing wave
+traveling wave
+node
+antinode
+harmonic
+overtone
+fundamental
+dissonance
+consonance
+timbre
+waveform shape
+square wave
+sine wave
+sawtooth wave
+triangle wave
+white noise
+pink noise
+brown noise
+static
+signal noise
+radio wave
+microwave
+infrared light
+visible light
+ultraviolet light
+x-ray beam
+gamma ray
+cosmic ray
+solar wind
+magnetic field
+electric field
+gravitational field
+force field
+energy barrier
+potential well
+quantum tunneling
+wave function
+superposition
+entanglement
+decoherence
+uncertainty
+probability cloud
+electron orbit
+photon
+neutrino
+quark
+gluon
+boson
+fermion
+antimatter
+dark energy
+vacuum energy
+zero point
+singularity
+event horizon
+accretion disk
+gravitational lens
+time dilation
+redshift
+blueshift
+doppler effect
+parallax
+aberration
+precession
+nutation
+libration
+tidal force
+roche limit
+lagrange point
+orbital mechanics
+trajectory
+parabola
+ellipse
+hyperbola
+geodesic
+curvature
+torsion
+topology
+genus
+euler characteristic
+knot theory
+braid
+weave
+warp and weft
+loom
+spindle
+bobbin
+thread
+yarn
+fiber
+filament
+strand
+cable
+rope
+chain
+link
+mesh
+net
+web
+grid structure
+matrix
+array
+vector
+tensor
+scalar field
+vector field
+tensor field
+manifold
+surface
+boundary
+edge
+vertex
+face
+polyhedron
+icosahedron
+dodecahedron
+octahedron
+tetrahedron
+cube
+sphere
+torus
+klein bottle
+mobius strip
+cross cap
+projective plane
+hyperbolic plane
+saddle surface
+minimal surface
+soap bubble
+soap film
+meniscus
+capillary
+surface tension
+viscosity
+turbulence
+laminar flow
+reynolds number
+boundary layer
+wake
+vortex ring
+smoke ring
+toroidal vortex
+convection cell
+benard cell
+rayleigh taylor
+kelvin helmholtz
+mushroom cloud
+plume
+jet
+fountain jet
+spray pattern
+droplet
+raindrop
+teardrop
+dewdrop
+water crown
+splash crown
+ripple ring
+concentric circles
+expanding ring
+shock wave
+sonic boom
+mach cone
+bow shock
+magnetosphere
+van allen belt
+ionosphere
+thermosphere
+mesosphere
+stratosphere
+troposphere
+weather front
+cold front
+warm front
+occluded front
+stationary front
+pressure system
+high pressure
+low pressure
+cyclone
+anticyclone
+jet stream
+trade wind
+monsoon wind
+sea breeze
+land breeze
+mountain wave
+lee wave
+rotor cloud
+lenticular cloud
+cumulus cloud
+cumulonimbus
+stratus cloud
+cirrus cloud
+alto cloud
+nimbus cloud
+fog bank
+sea fog
+radiation fog
+advection fog
+freezing fog
+ice fog
+diamond dust
+ice crystal
+snowflake
+hoar frost
+rime ice
+glaze ice
+black ice
+permafrost pattern
+ice wedge
+pingo
+patterned ground
+solifluction
+frost heave
+needle ice
+ice lens
+cryoturbation
+thermokarst
+thaw lake
+ice dam
+jokulhlaup
+glacial outburst
+meltwater
+glacial stream
+braided river
+meandering river
+anastomosing river
+levee
+floodplain
+terrace river
+alluvial fan
+bajada
+pediment
+inselberg
+monadnock
+tor
+kopje
+bornhardt
+hogback
+cuesta
+dip slope
+scarp slope
+fault line
+graben
+horst
+rift valley
+transform fault
+subduction zone
+volcanic arc
+island arc
+back arc basin
+forearc
+trench slope
+accretionary wedge
+melange
+ophiolite
+pillow lava
+columnar basalt
+obsidian flow
+pumice
+scoria
+tuff
+ignimbrite
+volcanic ash
+tephra
+lahar
+pyroclastic flow
+nuee ardente
+volcanic bomb
+spatter cone
+cinder cone
+shield volcano
+stratovolcano
+caldera
+maar
+phreatic eruption
+strombolian
+vulcanian
+plinian
+hawaiian eruption
+surtseyan
+submarine eruption
+hydrothermal field
+sinter terrace
+travertine terrace
+tufa tower
+geyserite
+siliceous sinter
+hot pool
+mud pot
+fumarole vent
+solfatara
+black sand
+green sand
+red sand
+white sand
+pink sand
+glass beach
+pebble beach
+cobble beach
+boulder beach
+sea cliff
+wave cut platform
+marine terrace
+raised beach
+tombolo
+spit
+baymouth bar
+barrier island
+barrier reef
+fringing reef
+patch reef
+bank reef
+wall reef
+reef pass
+reef channel
+blue hole
+underwater sinkhole
+submarine canyon
+continental shelf
+continental slope
+continental rise
+abyssal hill
+seamount
+guyot
+tablemount
+oceanic plateau
+fracture zone
+transform ridge
+spreading center
+rift zone
+pillow mound
+smoker chimney
+tube worm colony
+chemosynthetic community
+cold seep
+mud volcano
+pockmark
+gas hydrate
+methane seep
+asphalt volcano
+tar pit
+oil seep
+natural gas flare
+eternal flame
+burning mountain
+coal seam fire
+mine fire
+spontaneous combustion
+phosphorescence glow
+foxfire
+will o wisp
+saint elmo fire
+ball lightning
+sprite lightning
+blue jet
+elve lightning
+terrestrial gamma flash
+transient luminous event
+zodiacal light
+gegenschein
+airglow
+skyglow
+light pollution
+star trail
+milky way band
+zodiac constellation
+circumpolar star
+variable star
+binary star
+neutron star
+pulsar
+magnetar
+white dwarf
+red giant
+blue supergiant
+yellow hypergiant
+wolf rayet star
+t tauri star
+protostar
+stellar nursery
+emission nebula
+reflection nebula
+dark nebula
+planetary nebula
+supernova remnant
+pulsar wind nebula
+bow shock nebula
+herbig haro object
+protoplanetary disk
+debris disk
+zodiacal dust
+interplanetary medium
+heliosphere
+heliopause
+termination shock
+bow shock helio
+oort cloud
+kuiper belt
+scattered disk
+centaur object
+trojan asteroid
+near earth object
+potentially hazardous
+main belt asteroid
+asteroid family
+kirkwood gap
+resonance orbit
+orbital resonance
+mean motion
+secular resonance
+kozai mechanism
+yarkovsky effect
+poynting robertson
+radiation pressure
+solar sail
+light pressure
+photon drive
+ion drive
+plasma thruster
+hall effect thruster
+magnetoplasmadynamic
+electric propulsion
+chemical rocket
+solid rocket
+liquid rocket
+hybrid rocket
+aerospike
+expansion deflection
+plug nozzle
+bell nozzle
+de laval nozzle
+scramjet
+ramjet
+turbojet
+turbofan
+turboprop
+turboshaft
+afterburner
+thrust vectoring
+gimbal
+reaction control
+attitude control
+momentum wheel
+reaction wheel
+control moment gyro
+star tracker
+sun sensor
+earth sensor
+horizon sensor
+magnetometer
+accelerometer
+gyroscope
+inertial navigation
+dead reckoning
+celestial navigation
+radio navigation
+satellite navigation
+global positioning
+differential gps
+rtk positioning
+photogrammetry
+remote sensing
+multispectral
+hyperspectral
+synthetic aperture radar
+interferometry
+baseline
+phase
+coherence signal
+correlation
+autocorrelation
+cross correlation
+convolution
+deconvolution
+fourier transform
+laplace transform
+z transform
+wavelet
+gabor filter
+edge detection
+feature detection
+corner detection
+blob detection
+ridge detection
+template matching
+pattern recognition
+image segmentation
+semantic segmentation
+instance segmentation
+panoptic segmentation
+depth estimation
+optical flow
+scene reconstruction
+structure from motion
+simultaneous localization
+visual odometry
+stereo vision
+monocular depth
+light field
+plenoptic
+holographic display
+volumetric display
+projection mapping
+pepper ghost
+retroreflection
+total internal reflection
+fiber optic
+light guide
+light pipe
+optical waveguide
+photonic crystal
+metamaterial
+negative index
+cloaking device
+transformation optics
+gradient index
+fresnel lens
+zone plate
+diffractive optic
+binary optic
+kinoform
+holographic element
+spatial light modulator
+digital micromirror
+liquid crystal
+electro optic
+acousto optic
+magneto optic
+nonlinear optic
+second harmonic
+third harmonic
+parametric oscillation
+four wave mixing
+self phase modulation
+cross phase modulation
+stimulated raman
+stimulated brillouin
+optical soliton
+dark soliton
+bright soliton
+vortex soliton
+spatial soliton
+temporal soliton
+dissipative soliton
+rogue wave
+freak wave
+tsunami wave
+seiche
+storm surge
+tidal bore
+undular bore
+hydraulic jump
+standing wave water
+ship wake
+kelvin wake
+bow wave
+stern wave
+beam sea
+following sea
+quartering sea
+head sea
+sea state
+beaufort scale
+swell
+ground swell
+wind sea
+chop
+confused sea
+cross sea
+rip current
+longshore current
+upwelling
+downwelling
+thermohaline
+deep water formation
+bottom water
+intermediate water
+surface water ocean
+mixed layer
+thermocline
+halocline
+pycnocline
+nutricline
+oxygen minimum
+dead zone ocean
+anoxic basin
+euxinic
+meromictic lake
+holomictic lake
+dimictic lake
+monomictic lake
+polymictic lake
+amictic lake
+oligotrophic
+mesotrophic
+eutrophic
+hypereutrophic
+algal bloom
+red tide
+harmful algal
+dinoflagellate
+diatom
+coccolithophore
+foraminifera
+radiolaria
+silicoflagellate
+acantharia
+tintinnid
+copepod
+krill
+mysid
+amphipod
+isopod
+barnacle
+mussel
+oyster
+clam
+scallop
+nautilus
+cuttlefish
+squid
+giant squid
+colossal squid
+blue ring octopus
+mimic octopus
+blanket octopus
+argonaut
+paper nautilus
+chambered nautilus
+ammonite
+belemnite
+trilobite fossil
+eurypterid
+anomalocaris
+hallucigenia
+opabinia
+wiwaxia
+pikaia
+haikouichthys
+coelacanth
+lungfish
+axolotl
+mudpuppy
+hellbender
+caecilian
+glass frog
+poison dart frog
+tree frog
+toad
+newt
+salamander
+gecko
+chameleon
+iguana
+komodo dragon
+monitor lizard
+skink
+anole
+basilisk
+tuatara
+crocodile
+alligator
+gharial
+sea turtle
+leatherback
+hawksbill
+loggerhead
+green sea turtle
+box turtle
+tortoise
+snapping turtle
+softshell turtle
+painted turtle
+slider turtle
+map turtle
+wood turtle
+spotted turtle
+bog turtle
+diamondback terrapin
+red ear slider
+yellow belly slider
+cooter
+river cooter
+peninsula cooter
+chicken turtle
+blanding turtle
+musk turtle
+mud turtle
+stinkpot
+alligator snapping turtle
+mata mata
+pig nose turtle
+fly river turtle
+side neck turtle
+snake neck turtle
+long neck turtle
+pelican
+stork
+heron
+crane bird
+ibis
+spoonbill
+egret
+bittern
+cormorant
+gannet
+booby
+albatross
+petrel
+shearwater
+fulmar
+puffin
+auk
+guillemot
+murre
+razorbill
+tern
+skua
+jaeger
+gull
+kittiwake
+skimmer
+tropicbird
+frigatebird
+pelecanus
+anhinga
+kingfisher
+bee eater
+roller bird
+hoopoe
+hornbill
+toucan
+woodpecker
+sapsucker
+flicker
+nuthatch
+creeper bird
+wren
+mockingbird
+thrasher
+catbird
+starling
+myna
+oriole
+blackbird
+meadowlark
+bobolink
+cowbird
+grackle
+crow
+raven
+magpie
+jay
+jackdaw
+rook
+chough
+treepie
+nutcracker bird
+clark nutcracker
+canada jay
+steller jay
+blue jay
+green jay
+pinyon jay
+scrub jay
+california condor
+andean condor
+turkey vulture
+black vulture
+king vulture
+secretary bird
+osprey
+kite bird
+harrier
+goshawk
+sparrowhawk
+buzzard
+red tailed hawk
+ferruginous hawk
+rough legged hawk
+broad winged hawk
+sharp shinned hawk
+cooper hawk
+harris hawk
+peregrine falcon
+merlin
+kestrel
+gyrfalcon
+prairie falcon
+aplomado falcon
+barn owl
+great horned owl
+snowy owl
+barred owl
+spotted owl
+screech owl
+burrowing owl
+long eared owl
+short eared owl
+saw whet owl
+elf owl
+pygmy owl
+hawk owl
+great grey owl
+spectacled owl
+tawny owl
+little owl
+tengmalm owl
+ural owl
+eagle owl
+fishing owl
+scops owl
+boobook
+morepork
+kakapo
+kea
+kiwi bird
+cassowary
+emu
+ostrich
+rhea
+tinamou
+quail
+partridge
+grouse
+ptarmigan
+prairie chicken
+turkey
+guinea fowl
+pheasant
+peafowl
+junglefowl
+tragopan
+monal
+satyr
+blood pheasant
+koklass
+impeyan
+cheer pheasant
+mikado pheasant
+silver pheasant
+golden pheasant
+lady amherst pheasant
+reeves pheasant
+ring necked pheasant
+copper pheasant
+green pheasant
+swinhoe pheasant
+edwards pheasant
+crested argus
+great argus
+peacock pheasant
+fireback pheasant
+gallopheasant
+lophura
+chrysolophus
+syrmaticus
+phasianus
+perdix
+coturnix
+alectoris
+francolinus
+bamboo partridge
+hill partridge
+snowcock
+chukar
+see see partridge
+sand partridge
+red legged partridge
+grey partridge
+japanese quail
+bobwhite
+mountain quail
+california quail
+gambel quail
+scaled quail
+elegant quail
+montezuma quail
+singing quail
+spot bellied bobwhite
+crested bobwhite
+black throated bobwhite
+stripe faced wood quail
+spotted wood quail
+black fronted wood quail
+dark backed wood quail
+gorgeted wood quail
+venezuelan wood quail
+black breasted wood quail
+rufous fronted wood quail
+tacarcuna wood quail
+marbled wood quail
+starred wood quail
+chestnut wood quail
+bearded wood quail
+long clawed mole vole
+brandt vole
+meadow vole
+prairie vole
+bank vole
+field vole
+water vole
+root vole
+tundra vole
+singing vole
+insular vole
+steppe vole
+muskrat
+lemming
+collared lemming
+bog lemming
+wood lemming
+norway lemming
+pied lemming
+hamster
+golden hamster
+dwarf hamster
+roborovski hamster
+campbell hamster
+chinese hamster
+gerbil
+mongolian gerbil
+fat tailed gerbil
+jird
+sand rat
+bushy tailed jird
+shaw jird
+libyan jird
+persian jird
+tristram jird
+sundevall jird
+dormouse
+hazel dormouse
+edible dormouse
+forest dormouse
+garden dormouse
+japanese dormouse
+african dormouse
+spiny dormouse
+desert dormouse
+woolly dormouse
+mouse eared dormouse
+birch mouse
+jumping mouse
+meadow jumping mouse
+woodland jumping mouse
+pacific jumping mouse
+kangaroo rat
+banner tailed
+merriam kangaroo rat
+ord kangaroo rat
+giant kangaroo rat
+desert kangaroo rat
+pocket mouse
+chaetodipus
+perognathus
+heteromys
+liomys
+pocket gopher
+botta pocket gopher
+plains pocket gopher
+southeastern pocket gopher
+mountain pocket gopher
+mazama pocket gopher
+camas pocket gopher
+yellow faced pocket gopher
+desert pocket gopher
+texas pocket gopher
+tropical pocket gopher
+variable pocket gopher
+big pocket gopher
+buller pocket gopher
+alcorn pocket gopher
+merriam pocket gopher
+querétaro pocket gopher
+smoky pocket gopher
+goldman pocket gopher
+oaxacan pocket gopher
+giant pocket gopher
+michoacan pocket gopher
+zinser pocket gopher
+tuxtla pocket gopher
+oriental pocket gopher
+queretaran pocket gopher
+llano pocket gopher
+plains harvest mouse
+eastern harvest mouse
+western harvest mouse
+salt marsh harvest mouse
+fulvous harvest mouse
+sumichrast harvest mouse
+volcano harvest mouse
+slender harvest mouse
+cozumel harvest mouse
+chiriqui harvest mouse
+darien harvest mouse
+hairy harvest mouse
+delicate harvest mouse
+narrow nosed harvest mouse
+short nosed harvest mouse
+small toothed harvest mouse
+nicaraguan harvest mouse
+costa rican harvest mouse
+talamancan harvest mouse
+goldman harvest mouse
+guerrero harvest mouse
+tropical harvest mouse
+gracile harvest mouse
+elfin harvest mouse
+crested porcupine
+old world porcupine
+brush tailed porcupine
+long tailed porcupine
+philippine porcupine
+malayan porcupine
+indian porcupine
+north american porcupine
+brazilian porcupine
+prehensile tailed porcupine
+thin spined porcupine
+tree porcupine
+bicolor spined porcupine
+stump tailed porcupine
