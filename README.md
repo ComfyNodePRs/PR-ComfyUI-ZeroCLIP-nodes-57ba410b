@@ -4,6 +4,8 @@ A ComfyUI custom node pack that provides **text-free, deterministic CLIP conditi
 
 Four distinct conditioning strategies are available, each as its own set of nodes. All output standard ComfyUI `CONDITIONING` that plugs directly into KSampler. **20 nodes** total, with SDXL support, batch generation, conditioning blending, and debug tools.
 
+For more information, visit the edu-site: **https://scuffedepoch.com/zeroclip-edu/**
+
 ## Installation
 
 Copy the `ZeroClip-nodes/` folder into your ComfyUI custom nodes directory:
@@ -17,6 +19,9 @@ Restart ComfyUI. Nodes appear under the **ZeroClip/** category in the node menu.
 **No pip install required.** The pack uses only torch and numpy, which ComfyUI already provides.
 
 ### Model Files
+
+Download pre-built model files from:
+**https://huggingface.co/mushroomfleet/zeroclip**
 
 Place your artifact files (`.npy`, `.npz`, `.pt`) into:
 
