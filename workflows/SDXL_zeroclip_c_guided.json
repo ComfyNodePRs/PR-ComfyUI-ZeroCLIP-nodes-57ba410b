@@ -1,0 +1,69 @@
+{
+  "1": {
+    "class_type": "ZeroClipC_LoadProjection",
+    "inputs": {
+      "projection_file": "SDXL_projection_seq.npz"
+    }
+  },
+  "2": {
+    "class_type": "ZeroClipC_ConditioningSDXL",
+    "inputs": {
+      "seed_int": 42,
+      "mode": "guided",
+      "seq_dimension": 2048,
+      "pooled_dimension": 1280,
+      "projection_seq": ["1", 0]
+    }
+  },
+  "3": {
+    "class_type": "ZeroClip_EmptyConditioning",
+    "inputs": {
+      "dimension": 2048,
+      "sdxl": true,
+      "pooled_dimension": 1280
+    }
+  },
+  "4": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+    }
+  },
+  "5": {
+    "class_type": "EmptyLatentImage",
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    }
+  },
+  "6": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": ["4", 0],
+      "positive": ["2", 0],
+      "negative": ["3", 0],
+      "latent_image": ["5", 0],
+      "seed": 0,
+      "steps": 20,
+      "cfg": 7.5,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "denoise": 1.0
+    }
+  },
+  "7": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": ["6", 0],
+      "vae": ["4", 2]
+    }
+  },
+  "8": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": ["7", 0],
+      "filename_prefix": "SDXL_ZeroClipC_guided"
+    }
+  }
+}
